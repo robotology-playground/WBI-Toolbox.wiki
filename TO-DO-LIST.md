@@ -1,7 +1,7 @@
 ###### To Do List
 - [ ] Yarp read should read bottles!
-- [ ] Documentation (Functions, etc)
 - [ ] ZMP block.
+- [x] Documentation (inside each block)
 - [x] ~~Debug incompatibilities with Gazebo (at the c++ whole body interface level)~~ - with Francesco Romano
 - [x] ~~Compile the Soft Real Time mex as another module of the library. Possibly make our own.~~
 - [x] ~~Modify YarpRead module so that you can specify the port you wanna read from and where you want it to connect. Connection should be done inside the block.~~
