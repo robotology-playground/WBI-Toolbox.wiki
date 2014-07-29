@@ -1,0 +1,1 @@
+Before reporting any issue please check this page to troubleshoot and diagnose your problems.
