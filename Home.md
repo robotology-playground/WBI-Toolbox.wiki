@@ -9,6 +9,7 @@ All computations are done with respect to a world reference frame that is locate
 
 ![forwardkinematics](https://cloud.githubusercontent.com/assets/5030039/3731994/e93bfbf2-16f4-11e4-9719-a47809c39f3c.png)
 
+The block wholeBodyModel/Set World Reference Frame can also be used to decide where to put the world either on the right or left foot.
 
 
 #### How to get the dependencies of a particular model
