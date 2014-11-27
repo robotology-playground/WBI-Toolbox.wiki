@@ -23,7 +23,12 @@ This way turning the shipped Java into an executable.
 Sometimes you might get this error (Matlab 2012b):
 
 ```bash
- To ensure consistent initialization of conditionally executed subsystem output ports in the block diagram 'impedanceControlNewWBI', you must enable strict bus modeling by setting both of the options 'Mux blocks used to create bus signals' and 'Bus signal treated as vector' in the Connectivity Diagnostics pane of the Configuration Parameters dialog box to 'error'. Note that you may need to make modifications to the block diagram to conform to the modeling standards set by these diagnostics. For more information on how to make such modifications, see Simulink documentation under 'Diagnostics Pane: Connectivity' or run the Model Advisor check 'Check for proper bus usage'
+ To ensure consistent initialization of conditionally executed subsystem output ports in the block diagram 'impedanceControlNewWBI', you must enable strict bus modeling by setting both of the options 'Mux blocks 
+used to create bus signals' and 'Bus signal treated as vector' in the Connectivity Diagnostics pane of 
+the Configuration Parameters dialog box to 'error'. Note that you may need to make modifications to the 
+block diagram to conform to the modeling standards set by these diagnostics. For more information on how
+ to make such modifications, see Simulink documentation under 'Diagnostics Pane: Connectivity' or run
+ the Model Advisor check 'Check for proper bus usage'
 ``` 
 
 To fix this error just follow the instructions. This should fix this issue.
