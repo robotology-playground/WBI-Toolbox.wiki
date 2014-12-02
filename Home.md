@@ -11,6 +11,9 @@ All computations are done with respect to a world reference frame that is locate
 
 The block wholeBodyModel/Set World Reference Frame can also be used to decide where to put the world either on the right or left foot.
 
+#### MATLAB/SIMULINK WBI-Toolbox Dependencies
+The following are the MATLAB/Simulink dependencies necessary for the WBI-Toolbox to work off the shelf. 
+| Matlab | Simulink | Simulink Coder | 
 
 #### How to get the dependencies of a particular model?
 It might be useful to know the Toolboxes and files dependencies of a particular Simulink model. If you want to check this yourself you can run in Matlab the following commands:
