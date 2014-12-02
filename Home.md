@@ -13,6 +13,7 @@ The block wholeBodyModel/Set World Reference Frame can also be used to decide wh
 
 #### MATLAB/SIMULINK WBI-Toolbox Dependencies
 The following are the MATLAB/Simulink dependencies necessary for the WBI-Toolbox to work off the shelf. 
+
 | Matlab | Simulink | Simulink Coder | 
 
 #### How to get the dependencies of a particular model?
