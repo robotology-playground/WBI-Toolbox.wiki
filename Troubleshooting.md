@@ -34,7 +34,7 @@ block diagram to conform to the modeling standards set by these diagnostics. For
 To fix this error just follow the instructions. This should fix this issue.
 
 
-###### Matlab 2012 on new version of OS X
+# Matlab 2012 on new version of OS X
 If you are using an old version of Matlab, e.g. 2012b, on newer version of OS X (> 10.6), the mex compiling is not officially supported.
 Nevertheless a partial support is achievable with the following modifications:
 
