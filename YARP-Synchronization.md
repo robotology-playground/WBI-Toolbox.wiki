@@ -31,5 +31,6 @@ The code for `ySynchronizer` can be found in `$CODYCO_SUPERBUILD_ROOT/main/WBITo
   ```cpp
       InternalData *internalData = new InternalData();
   ```
-  The fields `clientPortName` and `serverPortName` of this new object are filled with the name of the clock port opened by the block (`clientPortName`)  and the name of the clock rpc port `/clock/rpc` opened by 
+  The fields `clientPortName` and `serverPortName` of this new object are filled with the name of the clock port opened by the block (`clientPortName`)  and the name of the clock rpc port `/clock/rpc` opened by the clock plugin. These ports are then connected. If this connection is not successful, most likely Gazebo was not launched with the clock plugin.
+ * The structure `InternalData` has another field called `clockServer` of type `ClockServer`, which defines the RPC interface for this module through the Thrift Interface Descriptive Language. 
 
